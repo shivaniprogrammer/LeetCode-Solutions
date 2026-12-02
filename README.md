@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 0 | 0 | 7 |
+| 7 | 1 | 0 | 8 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [C](Easy/0013-roman-to-integer/solution.c) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
+| 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [C++](Easy/0263-ugly-number/solution.cpp) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
