@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 13 | 1 | 0 | 14 |
+| 14 | 1 | 0 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [C++](Easy/0263-ugly-number/solution.cpp) |
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | [C++](Easy/0344-reverse-string/solution.cpp) |
+| 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | [C++](Easy/0345-reverse-vowels-of-a-string/solution.cpp) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
