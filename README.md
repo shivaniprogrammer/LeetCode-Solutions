@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 11 | 1 | 0 | 12 |
+| 12 | 1 | 0 | 13 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,6 +21,7 @@ My solutions to LeetCode problems.
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | [C++](Easy/0344-reverse-string/solution.cpp) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
+| 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
 | 1154 | [Day of the Year](https://leetcode.com/problems/day-of-the-year/) | Easy | Math, String | [C++](Easy/1154-day-of-the-year/solution.cpp) |
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [C++](Easy/1185-day-of-the-week/solution.cpp) |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [C++](Easy/1523-count-odd-numbers-in-an-interval-range/solution.cpp) |
