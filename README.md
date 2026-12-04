@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 18 | 1 | 0 | 19 |
+| 19 | 1 | 0 | 20 |
 <!-- stats:end -->
 
 ## Problems
@@ -16,6 +16,7 @@ My solutions to LeetCode problems.
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](Easy/0001-two-sum/solution.cpp) |
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [C](Easy/0013-roman-to-integer/solution.c) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [C++](Easy/0058-length-of-last-word/solution.cpp) |
+| 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | [C++](Easy/0088-merge-sorted-array/solution.cpp) |
 | 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Array, Bit Manipulation | [C++](Easy/0136-single-number/solution.cpp) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
