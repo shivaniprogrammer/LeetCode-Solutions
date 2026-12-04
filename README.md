@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 14 | 1 | 0 | 15 |
+| 15 | 1 | 0 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](Easy/0001-two-sum/solution.cpp) |
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [C](Easy/0013-roman-to-integer/solution.c) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [C++](Easy/0058-length-of-last-word/solution.cpp) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
