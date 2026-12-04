@@ -1,10 +1,19 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        int c=0;
-        for(int i=0;i<nums.size();i++){
-            c^=nums[i];
+       unordered_map<int,int> mp;
+       for(int i=0;i<nums.size();i++){
+        mp[nums[i]]++;
+       }
+       for(auto a :mp){
+        if(a.second==1){
+            return a.first;
         }
-        return c;
+
+       }
+       return -1;
+
+
+
     }
 };
