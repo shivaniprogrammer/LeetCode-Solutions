@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 20 | 1 | 0 | 21 |
+| 20 | 2 | 0 | 22 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | [C++](Easy/0088-merge-sorted-array/solution.cpp) |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | [C++](Easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) |
 | 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Array, Bit Manipulation | [C++](Easy/0136-single-number/solution.cpp) |
+| 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [C++](Medium/0189-rotate-array/solution.cpp) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
