@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 20 | 3 | 0 | 23 |
+| 21 | 3 | 0 | 24 |
 <!-- stats:end -->
 
 ## Problems
@@ -28,6 +28,7 @@ My solutions to LeetCode problems.
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | [C++](Easy/0344-reverse-string/solution.cpp) |
 | 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | [C++](Easy/0345-reverse-vowels-of-a-string/solution.cpp) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
+| 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [C++](Easy/0509-fibonacci-number/solution.cpp) |
 | 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | Array, Binary Search | [C++](Medium/0540-single-element-in-a-sorted-array/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
