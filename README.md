@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 21 | 3 | 0 | 24 |
+| 22 | 3 | 0 | 25 |
 <!-- stats:end -->
 
 ## Problems
@@ -32,6 +32,7 @@ My solutions to LeetCode problems.
 | 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | Array, Binary Search | [C++](Medium/0540-single-element-in-a-sorted-array/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
+| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Math, Dynamic Programming, Memoization | [C++](Easy/1137-n-th-tribonacci-number/solution.cpp) |
 | 1154 | [Day of the Year](https://leetcode.com/problems/day-of-the-year/) | Easy | Math, String | [C++](Easy/1154-day-of-the-year/solution.cpp) |
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [C++](Easy/1185-day-of-the-week/solution.cpp) |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [C++](Easy/1523-count-odd-numbers-in-an-interval-range/solution.cpp) |
