@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 27 | 4 | 0 | 31 |
+| 28 | 4 | 0 | 32 |
 <!-- stats:end -->
 
 ## Problems
@@ -42,6 +42,7 @@ My solutions to LeetCode problems.
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [C++](Easy/1185-day-of-the-week/solution.cpp) |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [C++](Easy/1523-count-odd-numbers-in-an-interval-range/solution.cpp) |
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Design, Simulation, Counting | [C++](Easy/1603-design-parking-system/solution.cpp) |
+| 1656 | [Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) | Easy | Array, Hash Table, Design, Data Stream | [C++](Easy/1656-design-an-ordered-stream/solution.cpp) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [C++](Easy/1678-goal-parser-interpretation/solution.cpp) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C++](Easy/2011-final-value-of-variable-after-performing-operations/solution.cpp) |
 <!-- problems:end -->
