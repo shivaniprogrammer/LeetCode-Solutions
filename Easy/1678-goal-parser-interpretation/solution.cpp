@@ -3,6 +3,7 @@ public:
     string interpret(string command) {
         string result= "";
         for(int i=0;i<command.size();i++){
+
             if(command[i]=='G'){
                 result+='G';
             }
@@ -16,5 +17,6 @@ public:
             }
         }
         return result;
+        
     }
 };
