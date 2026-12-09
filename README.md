@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 37 | 5 | 0 | 42 |
+| 38 | 5 | 0 | 43 |
 <!-- stats:end -->
 
 ## Problems
@@ -14,6 +14,7 @@ My solutions to LeetCode problems.
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](Easy/0001-two-sum/solution.cpp) |
+| 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [C++](Easy/0009-palindrome-number/solution.cpp) |
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [C](Easy/0013-roman-to-integer/solution.c) |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [C++](Medium/0050-powx-n/solution.cpp) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [C++](Easy/0058-length-of-last-word/solution.cpp) |
