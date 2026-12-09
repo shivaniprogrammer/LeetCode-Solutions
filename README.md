@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 29 | 5 | 0 | 34 |
+| 30 | 5 | 0 | 35 |
 <!-- stats:end -->
 
 ## Problems
@@ -25,6 +25,7 @@ My solutions to LeetCode problems.
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
+| 0225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | [C++](Easy/0225-implement-stack-using-queues/solution.cpp) |
 | 0232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | [C++](Easy/0232-implement-queue-using-stacks/solution.cpp) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [C++](Easy/0263-ugly-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Easy/0283-move-zeroes/solution.cpp) |
