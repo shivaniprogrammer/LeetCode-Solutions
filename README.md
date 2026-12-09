@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 39 | 5 | 0 | 44 |
+| 40 | 5 | 0 | 45 |
 <!-- stats:end -->
 
 ## Problems
@@ -47,6 +47,7 @@ My solutions to LeetCode problems.
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Math, Dynamic Programming, Memoization | [C++](Easy/1137-n-th-tribonacci-number/solution.cpp) |
 | 1154 | [Day of the Year](https://leetcode.com/problems/day-of-the-year/) | Easy | Math, String | [C++](Easy/1154-day-of-the-year/solution.cpp) |
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [C++](Easy/1185-day-of-the-week/solution.cpp) |
+| 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [C++](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.cpp) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [C++](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | Array, Stack, Design | [C++](Medium/1381-design-a-stack-with-increment-operation/solution.cpp) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Array | [C++](Easy/1470-shuffle-the-array/solution.cpp) |
