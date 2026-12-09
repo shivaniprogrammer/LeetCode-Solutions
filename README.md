@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 36 | 5 | 0 | 41 |
+| 37 | 5 | 0 | 42 |
 <!-- stats:end -->
 
 ## Problems
@@ -27,6 +27,7 @@ My solutions to LeetCode problems.
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
 | 0225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | [C++](Easy/0225-implement-stack-using-queues/solution.cpp) |
 | 0232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | [C++](Easy/0232-implement-queue-using-stacks/solution.cpp) |
+| 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Simulation, Number Theory | [C++](Easy/0258-add-digits/solution.cpp) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [C++](Easy/0263-ugly-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Easy/0283-move-zeroes/solution.cpp) |
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Math, Recursion | [C++](Easy/0326-power-of-three/solution.cpp) |
