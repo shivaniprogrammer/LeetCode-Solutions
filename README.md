@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 40 | 10 | 0 | 50 |
+| 40 | 11 | 0 | 51 |
 <!-- stats:end -->
 
 ## Problems
@@ -55,6 +55,7 @@ My solutions to LeetCode problems.
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [C++](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | Array, Stack, Design | [C++](Medium/1381-design-a-stack-with-increment-operation/solution.cpp) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Array | [C++](Easy/1470-shuffle-the-array/solution.cpp) |
+| 1472 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | Medium | Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream | [C++](Medium/1472-design-browser-history/solution.cpp) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array, Prefix Sum | [C++](Easy/1480-running-sum-of-1d-array/solution.cpp) |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [C++](Easy/1523-count-odd-numbers-in-an-interval-range/solution.cpp) |
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Design, Simulation, Counting | [C++](Easy/1603-design-parking-system/solution.cpp) |
