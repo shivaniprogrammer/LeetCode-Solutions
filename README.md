@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 40 | 11 | 0 | 51 |
+| 40 | 12 | 0 | 52 |
 <!-- stats:end -->
 
 ## Problems
@@ -43,6 +43,7 @@ My solutions to LeetCode problems.
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [C++](Easy/0509-fibonacci-number/solution.cpp) |
 | 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | Array, Binary Search | [C++](Medium/0540-single-element-in-a-sorted-array/solution.cpp) |
+| 0622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Array, Linked List, Design, Queue | [C++](Medium/0622-design-circular-queue/solution.cpp) |
 | 0703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream | [C++](Easy/0703-kth-largest-element-in-a-stream/solution.cpp) |
 | 0705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Array, Hash Table, Linked List, Design, Hash Function | [C++](Easy/0705-design-hashset/solution.cpp) |
 | 0706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Array, Hash Table, Linked List, Design, Hash Function | [C++](Easy/0706-design-hashmap/solution.cpp) |
