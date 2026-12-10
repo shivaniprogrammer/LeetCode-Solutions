@@ -6,9 +6,9 @@ public:
             int c=a+b;
             a=b;
             b=c;
+            c=a;
             n--;
         }
         return b;
-        
     }
 };
