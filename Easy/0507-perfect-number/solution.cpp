@@ -1,16 +1,19 @@
 class Solution {
 public:
     bool checkPerfectNumber(int num) {
-        int total=0;
-        int x=num;
+        int sum=0;
+        int og=num;
         for(int i=1;i<num-1;i++){
-            if(num%i==0){
-                total+=i;
+            if((num%i)==0){
+                sum+=i;
             }
         }
-        if(total==x){
+        if(sum==og){
             return true;
         }
-        return false;
+        else{
+            return false;
+        }
+        
     }
 };
