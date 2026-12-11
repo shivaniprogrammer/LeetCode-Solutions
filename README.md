@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 48 | 13 | 0 | 61 |
+| 49 | 13 | 0 | 62 |
 <!-- stats:end -->
 
 ## Problems
@@ -73,5 +73,6 @@ My solutions to LeetCode problems.
 | 1845 | [Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/) | Medium | Design, Heap (Priority Queue) | [C++](Medium/1845-seat-reservation-manager/solution.cpp) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C++](Easy/2011-final-value-of-variable-after-performing-operations/solution.cpp) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [C++](Easy/2235-add-two-integers/solution.cpp) |
+| 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | Easy | Math, Enumeration, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [C++](Easy/2427-number-of-common-factors/solution.cpp) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [C++](Easy/2520-count-the-digits-that-divide-a-number/solution.cpp) |
 <!-- problems:end -->
