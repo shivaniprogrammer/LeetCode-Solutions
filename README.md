@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 40 | 13 | 0 | 53 |
+| 41 | 13 | 0 | 54 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,6 +22,7 @@ My solutions to LeetCode problems.
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Math, Dynamic Programming, Memoization | [C++](Easy/0070-climbing-stairs/solution.cpp) |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | [C++](Easy/0088-merge-sorted-array/solution.cpp) |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | [C++](Easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) |
+| 0125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | [C++](Easy/0125-valid-palindrome/solution.cpp) |
 | 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Array, Bit Manipulation | [C++](Easy/0136-single-number/solution.cpp) |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm | [Java](Medium/0142-linked-list-cycle-ii/solution.java) |
 | 0155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | [C++](Medium/0155-min-stack/solution.cpp) |
