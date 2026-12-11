@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 41 | 13 | 0 | 54 |
+| 42 | 13 | 0 | 55 |
 <!-- stats:end -->
 
 ## Problems
@@ -29,6 +29,7 @@ My solutions to LeetCode problems.
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [C++](Medium/0189-rotate-array/solution.cpp) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
+| 0205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String | [C++](Easy/0205-isomorphic-strings/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
 | 0225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | [C++](Easy/0225-implement-stack-using-queues/solution.cpp) |
 | 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Math, Bit Manipulation, Recursion | [C++](Easy/0231-power-of-two/solution.cpp) |
