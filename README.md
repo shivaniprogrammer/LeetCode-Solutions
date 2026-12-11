@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 46 | 13 | 0 | 59 |
+| 47 | 13 | 0 | 60 |
 <!-- stats:end -->
 
 ## Problems
@@ -72,4 +72,5 @@ My solutions to LeetCode problems.
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [C++](Easy/1678-goal-parser-interpretation/solution.cpp) |
 | 1845 | [Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/) | Medium | Design, Heap (Priority Queue) | [C++](Medium/1845-seat-reservation-manager/solution.cpp) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C++](Easy/2011-final-value-of-variable-after-performing-operations/solution.cpp) |
+| 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [C++](Easy/2235-add-two-integers/solution.cpp) |
 <!-- problems:end -->
