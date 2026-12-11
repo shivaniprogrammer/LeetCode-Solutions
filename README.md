@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 56 | 13 | 0 | 69 |
+| 57 | 13 | 0 | 70 |
 <!-- stats:end -->
 
 ## Problems
@@ -74,6 +74,7 @@ My solutions to LeetCode problems.
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array, Matrix | [C++](Easy/1672-richest-customer-wealth/solution.cpp) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [C++](Easy/1678-goal-parser-interpretation/solution.cpp) |
 | 1845 | [Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/) | Medium | Design, Heap (Priority Queue) | [C++](Medium/1845-seat-reservation-manager/solution.cpp) |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array, Simulation | [C++](Easy/1929-concatenation-of-array/solution.cpp) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C++](Easy/2011-final-value-of-variable-after-performing-operations/solution.cpp) |
 | 2114 | [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Array, String | [C++](Easy/2114-maximum-number-of-words-found-in-sentences/solution.cpp) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [C++](Easy/2235-add-two-integers/solution.cpp) |
