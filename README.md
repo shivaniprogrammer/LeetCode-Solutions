@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 52 | 13 | 0 | 65 |
+| 53 | 13 | 0 | 66 |
 <!-- stats:end -->
 
 ## Problems
@@ -78,4 +78,5 @@ My solutions to LeetCode problems.
 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | Easy | Math, Enumeration, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [C++](Easy/2427-number-of-common-factors/solution.cpp) |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [C++](Easy/2469-convert-the-temperature/solution.cpp) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [C++](Easy/2520-count-the-digits-that-divide-a-number/solution.cpp) |
+| 3099 | [Harshad Number](https://leetcode.com/problems/harshad-number/) | Easy | Math | [C++](Easy/3099-harshad-number/solution.cpp) |
 <!-- problems:end -->
