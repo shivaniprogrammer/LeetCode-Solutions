@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 53 | 13 | 0 | 66 |
+| 54 | 13 | 0 | 67 |
 <!-- stats:end -->
 
 ## Problems
@@ -54,6 +54,7 @@ My solutions to LeetCode problems.
 | 0705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Array, Hash Table, Linked List, Design, Hash Function | [C++](Easy/0705-design-hashset/solution.cpp) |
 | 0706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Array, Hash Table, Linked List, Design, Hash Function | [C++](Easy/0706-design-hashmap/solution.cpp) |
 | 0707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Linked List, Design | [C++](Medium/0707-design-linked-list/solution.cpp) |
+| 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [C++](Easy/0709-to-lower-case/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Math, Dynamic Programming, Memoization | [C++](Easy/1137-n-th-tribonacci-number/solution.cpp) |
