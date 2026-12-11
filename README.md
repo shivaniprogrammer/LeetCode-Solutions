@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 54 | 13 | 0 | 67 |
+| 55 | 13 | 0 | 68 |
 <!-- stats:end -->
 
 ## Problems
@@ -69,6 +69,7 @@ My solutions to LeetCode problems.
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [C++](Easy/1523-count-odd-numbers-in-an-interval-range/solution.cpp) |
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Design, Simulation, Counting | [C++](Easy/1603-design-parking-system/solution.cpp) |
 | 1656 | [Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) | Easy | Array, Hash Table, Design, Data Stream | [C++](Easy/1656-design-an-ordered-stream/solution.cpp) |
+| 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | Easy | Array, String | [C++](Easy/1662-check-if-two-string-arrays-are-equivalent/solution.cpp) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array, Matrix | [C++](Easy/1672-richest-customer-wealth/solution.cpp) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [C++](Easy/1678-goal-parser-interpretation/solution.cpp) |
 | 1845 | [Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/) | Medium | Design, Heap (Priority Queue) | [C++](Medium/1845-seat-reservation-manager/solution.cpp) |
