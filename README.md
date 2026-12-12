@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 72 | 14 | 0 | 86 |
+| 73 | 14 | 0 | 87 |
 <!-- stats:end -->
 
 ## Problems
@@ -47,6 +47,7 @@ My solutions to LeetCode problems.
 | 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | [C++](Easy/0345-reverse-vowels-of-a-string/solution.cpp) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | [C++](Easy/0349-intersection-of-two-arrays/solution.cpp) |
 | 0380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Array, Hash Table, Math, Design, Randomized | [C++](Medium/0380-insert-delete-getrandom-o1/solution.cpp) |
+| 0383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Hash Table, String, Counting | [C++](Easy/0383-ransom-note/solution.cpp) |
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [C++](Easy/0387-first-unique-character-in-a-string/solution.cpp) |
 | 0412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Math, String, Simulation | [C++](Easy/0412-fizz-buzz/solution.cpp) |
 | 0414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array, Sorting | [C++](Easy/0414-third-maximum-number/solution.cpp) |
