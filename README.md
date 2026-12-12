@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 70 | 13 | 0 | 83 |
+| 70 | 14 | 0 | 84 |
 <!-- stats:end -->
 
 ## Problems
@@ -35,6 +35,7 @@ My solutions to LeetCode problems.
 | 0205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String | [C++](Easy/0205-isomorphic-strings/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
 | 0225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | [C++](Easy/0225-implement-stack-using-queues/solution.cpp) |
+| 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Medium/0229-majority-element-ii/solution.cpp) |
 | 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Math, Bit Manipulation, Recursion | [C++](Easy/0231-power-of-two/solution.cpp) |
 | 0232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | [C++](Easy/0232-implement-queue-using-stacks/solution.cpp) |
 | 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | [C++](Easy/0242-valid-anagram/solution.cpp) |
