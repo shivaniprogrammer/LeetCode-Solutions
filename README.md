@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 66 | 13 | 0 | 79 |
+| 67 | 13 | 0 | 80 |
 <!-- stats:end -->
 
 ## Problems
@@ -91,5 +91,6 @@ My solutions to LeetCode problems.
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [C++](Easy/2469-convert-the-temperature/solution.cpp) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [C++](Easy/2520-count-the-digits-that-divide-a-number/solution.cpp) |
 | 2651 | [Calculate Delayed Arrival Time](https://leetcode.com/problems/calculate-delayed-arrival-time/) | Easy | Math | [C++](Easy/2651-calculate-delayed-arrival-time/solution.cpp) |
+| 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | Math | [C++](Easy/2894-divisible-and-non-divisible-sums-difference/solution.cpp) |
 | 3099 | [Harshad Number](https://leetcode.com/problems/harshad-number/) | Easy | Math | [C++](Easy/3099-harshad-number/solution.cpp) |
 <!-- problems:end -->
