@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 76 | 14 | 0 | 90 |
+| 77 | 14 | 0 | 91 |
 <!-- stats:end -->
 
 ## Problems
@@ -43,6 +43,7 @@ My solutions to LeetCode problems.
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [C++](Easy/0263-ugly-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Easy/0283-move-zeroes/solution.cpp) |
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Math, Recursion | [C++](Easy/0326-power-of-three/solution.cpp) |
+| 0342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | Math, Bit Manipulation, Recursion | [C++](Easy/0342-power-of-four/solution.cpp) |
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | [C++](Easy/0344-reverse-string/solution.cpp) |
 | 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | [C++](Easy/0345-reverse-vowels-of-a-string/solution.cpp) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | [C++](Easy/0349-intersection-of-two-arrays/solution.cpp) |
