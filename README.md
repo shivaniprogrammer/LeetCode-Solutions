@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 60 | 13 | 0 | 73 |
+| 61 | 13 | 0 | 74 |
 <!-- stats:end -->
 
 ## Problems
@@ -64,6 +64,7 @@ My solutions to LeetCode problems.
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [C++](Easy/1185-day-of-the-week/solution.cpp) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [C++](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.cpp) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | [C++](Easy/1295-find-numbers-with-even-number-of-digits/solution.cpp) |
+| 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | Array | [C++](Easy/1299-replace-elements-with-greatest-element-on-right-side/solution.cpp) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [C++](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | Array, Stack, Design | [C++](Medium/1381-design-a-stack-with-increment-operation/solution.cpp) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Array | [C++](Easy/1470-shuffle-the-array/solution.cpp) |
