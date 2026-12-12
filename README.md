@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 81 | 14 | 0 | 95 |
+| 82 | 14 | 0 | 96 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [C](Easy/0013-roman-to-integer/solution.c) |
 | 0014 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Array, String, Trie | [C++](Easy/0014-longest-common-prefix/solution.cpp) |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | String, Stack, Bracket Sequences | [C++](Easy/0020-valid-parentheses/solution.cpp) |
+| 0027 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Array, Two Pointers | [C++](Easy/0027-remove-element/solution.cpp) |
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | [C++](Easy/0035-search-insert-position/solution.cpp) |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [C++](Medium/0050-powx-n/solution.cpp) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [C++](Easy/0058-length-of-last-word/solution.cpp) |
