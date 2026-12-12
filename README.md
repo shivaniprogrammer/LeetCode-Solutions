@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 77 | 14 | 0 | 91 |
+| 78 | 14 | 0 | 92 |
 <!-- stats:end -->
 
 ## Problems
@@ -52,6 +52,7 @@ My solutions to LeetCode problems.
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [C++](Easy/0387-first-unique-character-in-a-string/solution.cpp) |
 | 0412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Math, String, Simulation | [C++](Easy/0412-fizz-buzz/solution.cpp) |
 | 0414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array, Sorting | [C++](Easy/0414-third-maximum-number/solution.cpp) |
+| 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [C++](Easy/0485-max-consecutive-ones/solution.cpp) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [C++](Easy/0509-fibonacci-number/solution.cpp) |
 | 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | Array, Binary Search | [C++](Medium/0540-single-element-in-a-sorted-array/solution.cpp) |
