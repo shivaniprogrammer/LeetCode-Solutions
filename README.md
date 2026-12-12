@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 70 | 14 | 0 | 84 |
+| 71 | 14 | 0 | 85 |
 <!-- stats:end -->
 
 ## Problems
@@ -61,6 +61,7 @@ My solutions to LeetCode problems.
 | 0707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Linked List, Design | [C++](Medium/0707-design-linked-list/solution.cpp) |
 | 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [C++](Easy/0709-to-lower-case/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
+| 0977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Array, Two Pointers, Sorting | [C++](Easy/0977-squares-of-a-sorted-array/solution.cpp) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Math, Dynamic Programming, Memoization | [C++](Easy/1137-n-th-tribonacci-number/solution.cpp) |
 | 1154 | [Day of the Year](https://leetcode.com/problems/day-of-the-year/) | Easy | Math, String | [C++](Easy/1154-day-of-the-year/solution.cpp) |
