@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 73 | 14 | 0 | 87 |
+| 74 | 14 | 0 | 88 |
 <!-- stats:end -->
 
 ## Problems
@@ -87,6 +87,7 @@ My solutions to LeetCode problems.
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [C++](Easy/1678-goal-parser-interpretation/solution.cpp) |
 | 1716 | [Calculate Money in Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank/) | Easy | Math | [C++](Easy/1716-calculate-money-in-leetcode-bank/solution.cpp) |
 | 1845 | [Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/) | Medium | Design, Heap (Priority Queue) | [C++](Medium/1845-seat-reservation-manager/solution.cpp) |
+| 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Array, Simulation | [C++](Easy/1920-build-array-from-permutation/solution.cpp) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array, Simulation | [C++](Easy/1929-concatenation-of-array/solution.cpp) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C++](Easy/2011-final-value-of-variable-after-performing-operations/solution.cpp) |
 | 2114 | [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Array, String | [C++](Easy/2114-maximum-number-of-words-found-in-sentences/solution.cpp) |
