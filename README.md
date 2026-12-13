@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 84 | 14 | 0 | 98 |
+| 85 | 14 | 0 | 99 |
 <!-- stats:end -->
 
 ## Problems
@@ -82,6 +82,7 @@ My solutions to LeetCode problems.
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [C++](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | Array, Stack, Design | [C++](Medium/1381-design-a-stack-with-increment-operation/solution.cpp) |
 | 1389 | [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) | Easy | Array, Simulation | [C++](Easy/1389-create-target-array-in-the-given-order/solution.cpp) |
+| 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | Array, Hash Table, Counting | [C++](Easy/1394-find-lucky-integer-in-an-array/solution.cpp) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [C++](Easy/1431-kids-with-the-greatest-number-of-candies/solution.cpp) |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | Array, Sorting, Heap (Priority Queue) | [C++](Easy/1464-maximum-product-of-two-elements-in-an-array/solution.cpp) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Array | [C++](Easy/1470-shuffle-the-array/solution.cpp) |
