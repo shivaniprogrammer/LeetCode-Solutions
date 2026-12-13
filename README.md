@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 87 | 14 | 0 | 101 |
+| 88 | 14 | 0 | 102 |
 <!-- stats:end -->
 
 ## Problems
@@ -112,6 +112,7 @@ My solutions to LeetCode problems.
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [C++](Easy/2520-count-the-digits-that-divide-a-number/solution.cpp) |
 | 2651 | [Calculate Delayed Arrival Time](https://leetcode.com/problems/calculate-delayed-arrival-time/) | Easy | Math | [C++](Easy/2651-calculate-delayed-arrival-time/solution.cpp) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [C++](Easy/2652-sum-multiples/solution.cpp) |
+| 2744 | [Find Maximum Number of String Pairs](https://leetcode.com/problems/find-maximum-number-of-string-pairs/) | Easy | Array, Hash Table, String, Simulation | [C++](Easy/2744-find-maximum-number-of-string-pairs/solution.cpp) |
 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | Math | [C++](Easy/2894-divisible-and-non-divisible-sums-difference/solution.cpp) |
 | 3099 | [Harshad Number](https://leetcode.com/problems/harshad-number/) | Easy | Math | [C++](Easy/3099-harshad-number/solution.cpp) |
 <!-- problems:end -->
