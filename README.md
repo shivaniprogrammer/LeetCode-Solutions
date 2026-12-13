@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 92 | 14 | 0 | 106 |
+| 93 | 14 | 0 | 107 |
 <!-- stats:end -->
 
 ## Problems
@@ -103,6 +103,7 @@ My solutions to LeetCode problems.
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array, Simulation | [C++](Easy/1929-concatenation-of-array/solution.cpp) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [C++](Easy/2011-final-value-of-variable-after-performing-operations/solution.cpp) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Array, Hash Table, String, Counting | [C++](Easy/2053-kth-distinct-string-in-an-array/solution.cpp) |
+| 2085 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | Easy | Array, Hash Table, String, Counting | [C++](Easy/2085-count-common-words-with-one-occurrence/solution.cpp) |
 | 2114 | [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Array, String | [C++](Easy/2114-maximum-number-of-words-found-in-sentences/solution.cpp) |
 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | Easy | Math, Simulation | [C++](Easy/2169-count-operations-to-obtain-zero/solution.cpp) |
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | Array, Hash Table | [C++](Easy/2215-find-the-difference-of-two-arrays/solution.cpp) |
