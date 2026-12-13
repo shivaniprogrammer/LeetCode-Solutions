@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 82 | 14 | 0 | 96 |
+| 83 | 14 | 0 | 97 |
 <!-- stats:end -->
 
 ## Problems
@@ -67,6 +67,7 @@ My solutions to LeetCode problems.
 | 0707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Linked List, Design | [C++](Medium/0707-design-linked-list/solution.cpp) |
 | 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [C++](Easy/0709-to-lower-case/solution.cpp) |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | Easy | Math | [C++](Easy/0728-self-dividing-numbers/solution.cpp) |
+| 0771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table, String | [C++](Easy/0771-jewels-and-stones/solution.cpp) |
 | 0977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Array, Two Pointers, Sorting | [C++](Easy/0977-squares-of-a-sorted-array/solution.cpp) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Easy | Array, Sorting, Counting Sort, Bubble Sort | [C++](Easy/1051-height-checker/solution.cpp) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [C++](Easy/1108-defanging-an-ip-address/solution.cpp) |
