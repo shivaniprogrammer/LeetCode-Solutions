@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 91 | 14 | 0 | 105 |
+| 92 | 14 | 0 | 106 |
 <!-- stats:end -->
 
 ## Problems
@@ -107,6 +107,7 @@ My solutions to LeetCode problems.
 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | Easy | Math, Simulation | [C++](Easy/2169-count-operations-to-obtain-zero/solution.cpp) |
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | Array, Hash Table | [C++](Easy/2215-find-the-difference-of-two-arrays/solution.cpp) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [C++](Easy/2235-add-two-integers/solution.cpp) |
+| 2351 | [First Letter to Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice/) | Easy | Hash Table, String, Bit Manipulation, Counting | [C++](Easy/2351-first-letter-to-appear-twice/solution.cpp) |
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Simulation | [C++](Easy/2357-make-array-zero-by-subtracting-equal-amounts/solution.cpp) |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | Math, Number Theory | [C++](Easy/2413-smallest-even-multiple/solution.cpp) |
 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | Easy | Math, Enumeration, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [C++](Easy/2427-number-of-common-factors/solution.cpp) |
