@@ -1,19 +1,18 @@
 class OrderedStream {
 public:
-vector<string> a;
+vector<string> s;
 int ptr;
     OrderedStream(int n) {
-      a.resize(n+1);
-      ptr=1;  
-        
+        s.resize(n+1);
+        ptr=1;
     }
     
     vector<string> insert(int idKey, string value) {
-        a[idKey]=value;
-        vector<string>result;
-        while(ptr<a.size() && a[ptr]!= ""){
-            result.push_back(a[ptr]);
-            ptr++;
+        s[idKey]=value;
+        vector<string> result;
+        while(ptr<s.size() && s[ptr]!= ""){
+        result.push_back(s[ptr]);
+        ptr++;
         }
         return result;
     }
