@@ -1,18 +1,29 @@
-
 class Solution {
 public:
     bool isIsomorphic(string s, string t) {
-        int map1[256] = {0};
-        int map2[256] = {0};
 
-        for (int i = 0; i < s.size(); i++) {
+        unordered_map<char,char> sf;
+        unordered_map<char,char> tf;
 
-            if (map1[s[i]] != map2[t[i]]) {
-                return false;
+        for(int i = 0; i < s.size(); i++) {
+
+            if(sf.find(s[i]) != sf.end()) {
+                if(sf[s[i]] != t[i]) {
+                    return false;
+                }
+            }
+            else {
+                sf[s[i]] = t[i];
             }
 
-            map1[s[i]] = i + 1;
-            map2[t[i]] = i + 1;
+            if(tf.find(t[i]) != tf.end()) {
+                if(tf[t[i]] != s[i]) {
+                    return false;
+                }
+            }
+            else {
+                tf[t[i]] = s[i];
+            }
         }
 
         return true;
