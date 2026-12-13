@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 86 | 14 | 0 | 100 |
+| 87 | 14 | 0 | 101 |
 <!-- stats:end -->
 
 ## Problems
@@ -107,6 +107,7 @@ My solutions to LeetCode problems.
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Simulation | [C++](Easy/2357-make-array-zero-by-subtracting-equal-amounts/solution.cpp) |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | Math, Number Theory | [C++](Easy/2413-smallest-even-multiple/solution.cpp) |
 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | Easy | Math, Enumeration, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [C++](Easy/2427-number-of-common-factors/solution.cpp) |
+| 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Easy | Array, Hash Table, Two Pointers, Sorting | [C++](Easy/2441-largest-positive-integer-that-exists-with-its-negative/solution.cpp) |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [C++](Easy/2469-convert-the-temperature/solution.cpp) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [C++](Easy/2520-count-the-digits-that-divide-a-number/solution.cpp) |
 | 2651 | [Calculate Delayed Arrival Time](https://leetcode.com/problems/calculate-delayed-arrival-time/) | Easy | Math | [C++](Easy/2651-calculate-delayed-arrival-time/solution.cpp) |
