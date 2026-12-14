@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 98 | 18 | 0 | 116 |
+| 99 | 18 | 0 | 117 |
 <!-- stats:end -->
 
 ## Problems
@@ -85,6 +85,7 @@ My solutions to LeetCode problems.
 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | Array | [C++](Easy/1299-replace-elements-with-greatest-element-on-right-side/solution.cpp) |
 | 1313 | [Decompress Run-Length Encoded List](https://leetcode.com/problems/decompress-run-length-encoded-list/) | Easy | Array | [C++](Easy/1313-decompress-run-length-encoded-list/solution.cpp) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [C++](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.cpp) |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Array, Hash Table, Sorting, Counting Sort | [C++](Easy/1365-how-many-numbers-are-smaller-than-the-current-number/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | Array, Stack, Design | [C++](Medium/1381-design-a-stack-with-increment-operation/solution.cpp) |
 | 1389 | [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) | Easy | Array, Simulation | [C++](Easy/1389-create-target-array-in-the-given-order/solution.cpp) |
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | Array, Hash Table, Counting | [C++](Easy/1394-find-lucky-integer-in-an-array/solution.cpp) |
