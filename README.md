@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 93 | 14 | 0 | 107 |
+| 94 | 14 | 0 | 108 |
 <!-- stats:end -->
 
 ## Problems
@@ -32,6 +32,7 @@ My solutions to LeetCode problems.
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm | [Java](Medium/0142-linked-list-cycle-ii/solution.java) |
 | 0155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | [C++](Medium/0155-min-stack/solution.cpp) |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Easy/0169-majority-element/solution.cpp) |
+| 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math, String | [C++](Easy/0171-excel-sheet-column-number/solution.cpp) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [C++](Medium/0189-rotate-array/solution.cpp) |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [C++](Easy/0202-happy-number/solution.cpp) |
 | 0204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | [C++](Medium/0204-count-primes/solution.cpp) |
