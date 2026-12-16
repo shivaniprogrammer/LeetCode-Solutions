@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 100 | 21 | 0 | 121 |
+| 100 | 22 | 0 | 122 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,6 +20,7 @@ My solutions to LeetCode problems.
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [C](Easy/0013-roman-to-integer/solution.c) |
 | 0014 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Array, String, Trie | [C++](Easy/0014-longest-common-prefix/solution.cpp) |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | String, Stack, Bracket Sequences | [C++](Easy/0020-valid-parentheses/solution.cpp) |
+| 0022 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | String, Dynamic Programming, Backtracking, Bracket Sequences | [Python](Medium/0022-generate-parentheses/solution.py) |
 | 0027 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Array, Two Pointers | [C++](Easy/0027-remove-element/solution.cpp) |
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | [C++](Easy/0035-search-insert-position/solution.cpp) |
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Array, Hash Table, Matrix | [C++](Medium/0036-valid-sudoku/solution.cpp) |
