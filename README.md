@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 103 | 22 | 0 | 125 |
+| 104 | 22 | 0 | 126 |
 <!-- stats:end -->
 
 ## Problems
@@ -63,6 +63,7 @@ My solutions to LeetCode problems.
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [C++](Easy/0387-first-unique-character-in-a-string/solution.cpp) |
 | 0412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Math, String, Simulation | [C++](Easy/0412-fizz-buzz/solution.cpp) |
 | 0414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array, Sorting | [C++](Easy/0414-third-maximum-number/solution.cpp) |
+| 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array, Hash Table | [C++](Easy/0448-find-all-numbers-disappeared-in-an-array/solution.cpp) |
 | 0468 | [Validate IP Address](https://leetcode.com/problems/validate-ip-address/) | Medium | String | [C++](Medium/0468-validate-ip-address/solution.cpp) |
 | 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [C++](Easy/0485-max-consecutive-ones/solution.cpp) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [C++](Easy/0507-perfect-number/solution.cpp) |
