@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 104 | 23 | 0 | 127 |
+| 105 | 23 | 0 | 128 |
 <!-- stats:end -->
 
 ## Problems
@@ -73,6 +73,7 @@ My solutions to LeetCode problems.
 | 0628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | Array, Math, Sorting | [C++](Easy/0628-maximum-product-of-three-numbers/solution.cpp) |
 | 0645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy | Array, Hash Table, Bit Manipulation, Sorting | [C++](Easy/0645-set-mismatch/solution.cpp) |
 | 0657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | String, Simulation | [C++](Easy/0657-robot-return-to-origin/solution.cpp) |
+| 0674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | Easy | Array | [C++](Easy/0674-longest-continuous-increasing-subsequence/solution.cpp) |
 | 0703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream | [C++](Easy/0703-kth-largest-element-in-a-stream/solution.cpp) |
 | 0705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Array, Hash Table, Linked List, Design, Hash Function | [C++](Easy/0705-design-hashset/solution.cpp) |
 | 0706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Array, Hash Table, Linked List, Design, Hash Function | [C++](Easy/0706-design-hashmap/solution.cpp) |
