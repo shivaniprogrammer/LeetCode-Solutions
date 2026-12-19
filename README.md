@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 106 | 23 | 0 | 129 |
+| 107 | 23 | 0 | 130 |
 <!-- stats:end -->
 
 ## Problems
@@ -124,6 +124,7 @@ My solutions to LeetCode problems.
 | 2085 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | Easy | Array, Hash Table, String, Counting | [C++](Easy/2085-count-common-words-with-one-occurrence/solution.cpp) |
 | 2114 | [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Array, String | [C++](Easy/2114-maximum-number-of-words-found-in-sentences/solution.cpp) |
 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | Easy | Math, Simulation | [C++](Easy/2169-count-operations-to-obtain-zero/solution.cpp) |
+| 2176 | [Count Equal and Divisible Pairs in an Array](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/) | Easy | Array | [C++](Easy/2176-count-equal-and-divisible-pairs-in-an-array/solution.cpp) |
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | Array, Hash Table | [C++](Easy/2215-find-the-difference-of-two-arrays/solution.cpp) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [C++](Easy/2235-add-two-integers/solution.cpp) |
 | 2351 | [First Letter to Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice/) | Easy | Hash Table, String, Bit Manipulation, Counting | [C++](Easy/2351-first-letter-to-appear-twice/solution.cpp) |
