@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 110 | 23 | 0 | 133 |
+| 111 | 23 | 0 | 134 |
 <!-- stats:end -->
 
 ## Problems
@@ -109,6 +109,7 @@ My solutions to LeetCode problems.
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array, Prefix Sum | [C++](Easy/1480-running-sum-of-1d-array/solution.cpp) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Array, Hash Table, Math, Counting | [C++](Easy/1512-number-of-good-pairs/solution.cpp) |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [C++](Easy/1523-count-odd-numbers-in-an-interval-range/solution.cpp) |
+| 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string/) | Easy | Array, String | [C++](Easy/1528-shuffle-string/solution.cpp) |
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Design, Simulation, Counting | [C++](Easy/1603-design-parking-system/solution.cpp) |
 | 1608 | [Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | Easy | Array, Binary Search, Sorting | [C++](Easy/1608-special-array-with-x-elements-greater-than-or-equal-x/solution.cpp) |
 | 1656 | [Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/) | Easy | Array, Hash Table, Design, Data Stream | [C++](Easy/1656-design-an-ordered-stream/solution.cpp) |
