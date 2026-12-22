@@ -7,14 +7,16 @@ public:
             a+=tolower(s[i]);
         }
     }
-        string rev=a;
-        reverse(rev.begin(),rev.end());
-        if(rev==a){
+        string ans;
+        
+        int right=a.size()-1;
+        while(right>=0){
+            ans+=a[right];
+            right--;
+        }
+        if(ans==a){
             return true;
         }
-        else{
-            return false;
-        }
-        
+        return false;
     }
 };
