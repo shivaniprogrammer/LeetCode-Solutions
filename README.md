@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 112 | 23 | 0 | 135 |
+| 112 | 24 | 0 | 136 |
 <!-- stats:end -->
 
 ## Problems
@@ -36,6 +36,7 @@ My solutions to LeetCode problems.
 | 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Array, Bit Manipulation | [C++](Easy/0136-single-number/solution.cpp) |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm | [Java](Medium/0142-linked-list-cycle-ii/solution.java) |
 | 0155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | [C++](Medium/0155-min-stack/solution.cpp) |
+| 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Two Pointers, Binary Search | [C++](Medium/0167-two-sum-ii-input-array-is-sorted/solution.cpp) |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Easy/0169-majority-element/solution.cpp) |
 | 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math, String | [C++](Easy/0171-excel-sheet-column-number/solution.cpp) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [C++](Medium/0189-rotate-array/solution.cpp) |
