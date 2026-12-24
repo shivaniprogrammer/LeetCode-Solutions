@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 113 | 24 | 0 | 137 |
+| 113 | 25 | 0 | 138 |
 <!-- stats:end -->
 
 ## Problems
@@ -26,6 +26,7 @@ My solutions to LeetCode problems.
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | [C++](Easy/0035-search-insert-position/solution.cpp) |
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Array, Hash Table, Matrix | [C++](Medium/0036-valid-sudoku/solution.cpp) |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Recursion | [C++](Medium/0050-powx-n/solution.cpp) |
+| 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | [C++](Medium/0053-maximum-subarray/solution.cpp) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [C++](Easy/0058-length-of-last-word/solution.cpp) |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [C++](Easy/0066-plus-one/solution.cpp) |
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Math, Dynamic Programming, Memoization | [C++](Easy/0070-climbing-stairs/solution.cpp) |
