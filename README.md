@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 113 | 26 | 0 | 139 |
+| 114 | 26 | 0 | 140 |
 <!-- stats:end -->
 
 ## Problems
@@ -148,6 +148,7 @@ My solutions to LeetCode problems.
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [C++](Easy/2652-sum-multiples/solution.cpp) |
 | 2744 | [Find Maximum Number of String Pairs](https://leetcode.com/problems/find-maximum-number-of-string-pairs/) | Easy | Array, Hash Table, String, Simulation | [C++](Easy/2744-find-maximum-number-of-string-pairs/solution.cpp) |
 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | Math | [C++](Easy/2894-divisible-and-non-divisible-sums-difference/solution.cpp) |
+| 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | Easy | Array, String | [C++](Easy/2942-find-words-containing-character/solution.cpp) |
 | 3005 | [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | Easy | Array, Hash Table, Counting | [C++](Easy/3005-count-elements-with-maximum-frequency/solution.cpp) |
 | 3099 | [Harshad Number](https://leetcode.com/problems/harshad-number/) | Easy | Math | [C++](Easy/3099-harshad-number/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | Easy | Array, Hash Table, Math | [C++](Easy/3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
