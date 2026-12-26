@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 119 | 26 | 0 | 145 |
+| 120 | 26 | 0 | 146 |
 <!-- stats:end -->
 
 ## Problems
@@ -146,6 +146,7 @@ My solutions to LeetCode problems.
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Easy | Array, Hash Table, Two Pointers, Sorting | [C++](Easy/2441-largest-positive-integer-that-exists-with-its-negative/solution.cpp) |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [C++](Easy/2469-convert-the-temperature/solution.cpp) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [C++](Easy/2520-count-the-digits-that-divide-a-number/solution.cpp) |
+| 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | Array, Math | [C++](Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/solution.cpp) |
 | 2540 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy | Array, Hash Table, Two Pointers, Binary Search | [C++](Easy/2540-minimum-common-value/solution.cpp) |
 | 2651 | [Calculate Delayed Arrival Time](https://leetcode.com/problems/calculate-delayed-arrival-time/) | Easy | Math | [C++](Easy/2651-calculate-delayed-arrival-time/solution.cpp) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [C++](Easy/2652-sum-multiples/solution.cpp) |
