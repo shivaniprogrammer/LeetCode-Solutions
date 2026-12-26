@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 118 | 26 | 0 | 144 |
+| 119 | 26 | 0 | 145 |
 <!-- stats:end -->
 
 ## Problems
@@ -121,6 +121,7 @@ My solutions to LeetCode problems.
 | 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | Easy | Array, String | [C++](Easy/1662-check-if-two-string-arrays-are-equivalent/solution.cpp) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array, Matrix | [C++](Easy/1672-richest-customer-wealth/solution.cpp) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [C++](Easy/1678-goal-parser-interpretation/solution.cpp) |
+| 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | Easy | Math, Simulation | [C++](Easy/1688-count-of-matches-in-tournament/solution.cpp) |
 | 1716 | [Calculate Money in Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank/) | Easy | Math | [C++](Easy/1716-calculate-money-in-leetcode-bank/solution.cpp) |
 | 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | Array, Hash Table, Counting | [C++](Easy/1748-sum-of-unique-elements/solution.cpp) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Two Pointers, String | [C++](Easy/1768-merge-strings-alternately/solution.cpp) |
